@@ -1,0 +1,34 @@
+site_name: Documentación Actividad 2.1 - Alejo
+site_description: Documentación de los ejercicios 1B, 2B, 3B y 4B de la Actividad 2.1 (Jekyll y MkDocs)
+site_author: Alejo Ruiz
+site_url: https://alejor07.github.io/actividad21-4A/
+repo_url: https://github.com/Alejor07/actividad21-4A
+repo_name: Alejor07/actividad21-4A
+
+theme:
+  name: material
+  language: es
+  palette:
+    scheme: slate
+    primary: deep purple
+    accent: amber
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - content.code.copy
+
+nav:
+  - Inicio: index.md
+  - Ejercicio 1B - S3: ejercicio1B.md
+  - Ejercicio 2B - Amplify con Git: ejercicio2B.md
+  - Ejercicio 3B - Amplify sin Git: ejercicio3B.md
+  - Ejercicio 4B - S3, Amplify y CloudFront: ejercicio4B.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - tables
+  - attr_list
+
+copyright: Alejo Ruiz - Actividad 2.1 de IAW
