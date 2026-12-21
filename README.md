@@ -4,7 +4,7 @@ Documentación de los ejercicios 1B, 2B, 3B y 4B de la Actividad 2.1
 (Jekyll y MkDocs), generada con MkDocs y el tema Material.
 
 - **GitHub Pages:** https://alejor07.github.io/actividad21-4A/
-- **Cloudflare Pages:** PENDIENTE (se anota al desplegar)
+- **Cloudflare Pages:** https://actividad21-4a-70w.pages.dev
 
 ## Uso en local
 
